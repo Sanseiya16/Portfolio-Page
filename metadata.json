@@ -1,0 +1,6 @@
+{
+  "name": "Portofolio Profesional Akuntansi — Lulusan S1 Akuntansi UNAIR",
+  "description": "Portofolio profesional akuntansi, audit, perpajakan, dan sistem informasi keuangan dengan sertifikasi ACCA HDPC 2026, CAP, dan Brevet A & B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
